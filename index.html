@@ -173,6 +173,19 @@ footer p{margin:2px 0;color:var(--mut)}
 .gift{display:flex;align-items:center;gap:8px;font-size:15px;text-transform:uppercase}
 .gift input{width:18px;height:18px;accent-color:var(--dark)}
 @media(max-width:760px){.ages{flex-wrap:nowrap;overflow-x:auto;margin-inline:-4px}.ages>span{white-space:nowrap}.xmas{grid-template-columns:minmax(0,1fr);padding:20px 18px 20px 24px}.helpfab span{display:none}.helpfab{padding:0;width:58px;justify-content:center}}
+.rows{margin-top:34px;display:grid;gap:30px}
+.rowh{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:12px}
+.rowh h2{font-size:26px;font-weight:500;text-transform:uppercase}
+.rowh p{margin:0;color:var(--mut);font-size:15px}
+.strip{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(170px,210px);gap:20px;overflow-x:auto;padding-bottom:10px;scroll-snap-type:x proximity}
+.strip .it{scroll-snap-align:start}
+.strip .add{font-size:13px;letter-spacing:.02em}
+.chars{display:flex;flex-wrap:wrap;gap:8px}
+.chars button{border:1px solid var(--dark);background:var(--card);min-height:44px;padding:0 16px;font-size:16px;text-transform:uppercase;letter-spacing:.04em}
+.chars button span{color:var(--mut);font-size:14px;margin-left:6px}
+.chars button:hover{background:var(--dark);color:#fff}.chars button:hover span{color:#ddd}
+.pinfo{display:grid;gap:4px;font-size:15px;color:#55554e;background:var(--pink);padding:10px 12px}
+.pinfo b{font-weight:500;color:var(--ink)}
 .toast{position:fixed;left:50%;bottom:20px;transform:translate(-50%,200%);visibility:hidden;background:var(--dark);color:#fff;padding:12px 18px;z-index:70;transition:transform .2s;font-size:16px}
 .toast.on{transform:translate(-50%,0);visibility:visible}
 @media(max-width:980px){.perks{grid-template-columns:repeat(2,minmax(0,1fr))}.items{grid-template-columns:repeat(3,minmax(0,1fr))}.shop{grid-template-columns:180px minmax(0,1fr);gap:24px}}
@@ -303,6 +316,11 @@ footer p{margin:2px 0;color:var(--mut)}
   </div>
  </section>
 
+ <div class="rows">
+  <section aria-labelledby="ideasT"><div class="rowh"><h2 id="ideasT">Ideas para regalar</h2><p>Deslizá para ver más</p></div><div class="strip" id="ideas"></div></section>
+  <section aria-labelledby="persT"><div class="rowh"><h2 id="persT">Personajes favoritos</h2></div><div class="chars" id="chars"></div></section>
+ </div>
+
  <div class="shop" id="catalogo">
   <aside class="side"><h2>Categorías principales</h2><ul id="cats"></ul></aside>
   <main>
@@ -363,6 +381,11 @@ footer p{margin:2px 0;color:var(--mut)}
    <p class="note">El costo del envío depende del destino: te lo pasamos por WhatsApp antes de confirmar.</p>
   </div>
   <label class="gift" for="regalo"><input type="checkbox" id="regalo">Es para regalo</label>
+  <div class="ship" id="giftBox" hidden>
+   <div><label for="para">¿Quién lo recibe?</label><input id="para" placeholder="Ej: Sofi, mi sobrina"></div>
+   <div><label for="tarj">Mensaje para la tarjeta (opcional)</label><textarea id="tarj" placeholder="Ej: ¡Feliz Navidad! Te quiere, la tía Laura"></textarea></div>
+   <p class="note" id="giftNote">Si lo enviamos a otra dirección, contanos cuál en los comentarios.</p>
+  </div>
   <div><label for="obs">Comentarios (opcional)</label><textarea id="obs" placeholder="Ej: es para regalo"></textarea></div>
   <a class="wa" id="wa" href="https://wa.me/5491138990362" target="_blank" rel="noopener" aria-disabled="true">Finalizar compra por WhatsApp</a>
   <p class="note">Te confirmamos stock y forma de pago por WhatsApp.</p>
@@ -449,7 +472,7 @@ function cartRender(){
  const tot=cart.reduce((a,l)=>a+l.pr*l.q,0);$('tot').textContent=fmt(tot);
  $('lines').innerHTML=cart.length?cart.map((l,i)=>{const p=byId[l.id]||{n:l.n,c:l.c};return `<div class="ln"><div class="mini">${ico(l.c)}${byId[l.id]?imgTag(p):''}</div><div><b>${esc(l.n)}</b>${l.vn?`<small>${esc(l.vn)}</small>`:''}<div class="qty"><button type="button" data-m="${i}" aria-label="Quitar uno">−</button><span>${l.q}</span><button type="button" data-p="${i}" aria-label="Sumar uno">+</button></div></div><div class="lp">${fmt(l.pr*l.q)}<button class="rm" type="button" data-r="${i}">Eliminar</button></div></div>`}).join(''):'<p class="empty">El carrito de compras está vacío.</p>';
  const nom=$('nom').value.trim(),obs=$('obs').value.trim();
- const msg=`¡Hola Tienda Verdún! ${nom?'Soy '+nom+'. ':''}Quiero hacer este pedido:\n\n${cart.map(l=>`• ${l.q} x ${l.n}${l.vn?' ('+l.vn+')':''} — ${fmt(l.pr*l.q)}`).join('\n')}\n\nTotal: ${fmt(tot)}\nEntrega: ${$('ent').selectedOptions[0].text}${$('ent').value==='int'?`\nDestino: ${[$('loc').value.trim(),$('prov').value].filter(Boolean).join(', ')||'(a completar)'}${$('cp').value.trim()?' (CP '+$('cp').value.trim()+')':''}\n¿Cuánto sale el envío?`:''}${$('regalo').checked?'\nEs para regalo 🎁':''}${obs?'\nComentarios: '+obs:''}\n\n¿Me confirman stock y forma de pago? ¡Gracias!`;
+ const msg=`¡Hola Tienda Verdún! ${nom?'Soy '+nom+'. ':''}Quiero hacer este pedido:\n\n${cart.map(l=>`• ${l.q} x ${l.n}${l.vn?' ('+l.vn+')':''} — ${fmt(l.pr*l.q)}`).join('\n')}\n\nTotal: ${fmt(tot)}\nEntrega: ${$('ent').selectedOptions[0].text}${$('ent').value==='int'?`\nDestino: ${[$('loc').value.trim(),$('prov').value].filter(Boolean).join(', ')||'(a completar)'}${$('cp').value.trim()?' (CP '+$('cp').value.trim()+')':''}\n¿Cuánto sale el envío?`:''}${$('regalo').checked?'\nEs para regalo 🎁'+($('para').value.trim()?'\nLo recibe: '+$('para').value.trim():'')+($('tarj').value.trim()?'\nMensaje para la tarjeta: "'+$('tarj').value.trim()+'"':''):''}${obs?'\nComentarios: '+obs:''}\n\n¿Me confirman stock y forma de pago? ¡Gracias!`;
  const a=$('wa');a.href=`https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;a.setAttribute('aria-disabled',cart.length?'false':'true');
  save();
 }
@@ -476,14 +499,14 @@ function openCart(o){$('drawer').classList.toggle('on',o);$('scrim').classList.t
 function detail(i){
  const p=P[i],pr=priceOf(p,0);
  const sel=p.v?`<select data-v="${i}" aria-label="Elegí modelo">${p.v.map((v,j)=>`<option value="${j}">${esc(v[0]||'Modelo '+(j+1))}</option>`).join('')}</select>`:'';
- $('mbox').innerHTML=`<div class="pic">${ico(p.c)}${imgTag(p,true)}</div><div class="mb"><span class="cat">${esc(p.c)}${p.s?' · '+esc(p.s):''}</span><h3>${esc(p.n)}</h3><div class="price" id="mpr">${fmt(pr.o||pr.p)}${pr.o?`<s>${fmt(pr.p)}</s>`:''}</div>${p.a?`<span class="agetag">Edad sugerida: ${ageTxt(p.a)}</span>`:''}${sel}${p.d?`<p>${esc(p.d)}</p>`:''}<button class="add" type="button" data-a="${i}">Agregar al carrito</button><div class="share"><button type="button" data-sh="${i}">Copiar link</button><a href="https://wa.me/?text=${encodeURIComponent('Mirá esto en Tienda Verdún: '+p.n+' '+link(p))}" target="_blank" rel="noopener">Compartir</a></div><button class="close" type="button" id="mclose">Seguir comprando</button></div>`;
+ $('mbox').innerHTML=`<div class="pic">${ico(p.c)}${imgTag(p,true)}</div><div class="mb"><span class="cat">${esc(p.c)}${p.s?' · '+esc(p.s):''}</span><h3>${esc(p.n)}</h3><div class="price" id="mpr">${fmt(pr.o||pr.p)}${pr.o?`<s>${fmt(pr.p)}</s>`:''}</div>${p.a?`<span class="agetag">Edad sugerida: ${ageTxt(p.a)}</span>`:''}${sel}${p.d?`<p>${esc(p.d)}</p>`:''}<button class="add" type="button" data-a="${i}">Agregar al carrito</button><div class="pinfo"><span><b>Enviamos a todo el país</b> · el costo depende del destino</span><span><b>Retiro sin cargo</b> en Carlos Casares 1089, Castelar</span><span><b>¿Es para regalo?</b> Marcalo en el carrito y lo mandamos a quien lo recibe</span></div><div class="share"><button type="button" data-sh="${i}">Copiar link</button><a href="https://wa.me/?text=${encodeURIComponent('Mirá esto en Tienda Verdún: '+p.n+' '+link(p))}" target="_blank" rel="noopener">Compartir</a></div><button class="close" type="button" id="mclose">Seguir comprando</button></div>`;
  $('modal').classList.add('on');
  try{history.replaceState(null,'','#p/'+p.id)}catch(e){}
 }
 const link=p=>location.href.split('#')[0]+'#p/'+p.id;
 function closeModal(){$('modal').classList.remove('on');if(location.hash.startsWith('#p/'))try{history.replaceState(null,'',location.href.split('#')[0])}catch(e){}}
 function fromHash(){const m=location.hash.match(/^#p\/([a-z0-9-]+)/);if(m&&byId[m[1]])detail(byId[m[1]]._i)}
-function gift(o){Object.assign(st,{cat:'Todo',sub:'',sale:false,q:'',xmas:false,min:0,max:0,kind:''},o,{shown:PAGE});$('q').value='';renderCats();render();$('catalogo').scrollIntoView({block:'start'})}
+function gift(o){Object.assign(st,{cat:'Todo',sub:'',sale:false,q:'',xmas:false,min:0,max:0,kind:''},o,{shown:PAGE});$('q').value=st.q;renderCats();render();$('catalogo').scrollIntoView({block:'start'})}
 function setSale(v){st.sale=v;st.cat='Todo';st.sub='';st.shown=PAGE;renderCats();render();$('catalogo').scrollIntoView({block:'start'})}
 async function shrink(file,max){max=max||900;
  const url=URL.createObjectURL(file);
@@ -519,6 +542,7 @@ document.addEventListener('click',e=>{
  else if(t.dataset.r!==undefined){cart.splice(+t.dataset.r,1);cartRender()}
  else if(t.id==='mclose')closeModal();
  else if(t.id==='hotNav')setSale(true);
+ else if(t.dataset.q!==undefined){gift({q:t.dataset.q})}
  else if(t.dataset.age!==undefined){st.age=+t.dataset.age;st.shown=PAGE;render()}
  else if(t.dataset.g!==undefined){const g=t.dataset.g;if(g==='x')gift({xmas:true});else{const[a,b]=g.split('-').map(Number);gift({min:a,max:b})}}
  else if(t.dataset.xf!==undefined){const k=t.dataset.xf;if(k==='xmas')st.xmas=false;if(k==='bud'){st.min=0;st.max=0}if(k==='kind')st.kind='';if(k==='age')st.age=0;st.shown=PAGE;render()}
@@ -544,7 +568,8 @@ $('sub').addEventListener('change',e=>{st.sub=e.target.value;st.shown=PAGE;rende
 $('sort').addEventListener('change',e=>{st.sort=e.target.value;render()});
 $('nofoto').addEventListener('change',e=>{st.nofoto=e.target.checked;st.shown=PAGE;render()});
 $('more').addEventListener('click',()=>{st.shown+=PAGE;render()});
-['nom','obs','ent','regalo','prov','loc','cp'].forEach(id=>$(id).addEventListener('input',cartRender));$('ent').addEventListener('change',()=>{$('ship').hidden=$('ent').value!=='int';cartRender()});$('prov').addEventListener('change',cartRender);$('regalo').addEventListener('change',cartRender);
+$('regalo').addEventListener('change',()=>{$('giftBox').hidden=!$('regalo').checked});
+['nom','obs','ent','regalo','prov','loc','cp','para','tarj'].forEach(id=>$(id).addEventListener('input',cartRender));$('ent').addEventListener('change',()=>{$('ship').hidden=$('ent').value!=='int';cartRender()});$('prov').addEventListener('change',cartRender);$('regalo').addEventListener('change',cartRender);
 cartRender();
 const H={age:0,bud:'',kind:''};
 function help(o){$('help').classList.toggle('on',o);$('helpBtn').setAttribute('aria-expanded',o);if(o)helpRender()}
@@ -560,7 +585,15 @@ function helpRender(){
  if(dn>=0&&dn<=40)$('xd').textContent=dn===0?'¡Hoy es Navidad!':dn===1?'Falta 1 día para Navidad':'Faltan '+dn+' días para Navidad';
  else if(dr>=0&&dr<=12){$('xd').textContent=dr===0?'¡Hoy llegan los Reyes!':'Faltan '+dr+' días para Reyes';$('xt').textContent='Regalos de Reyes'}
  else{$('navidad').hidden=true;$('xNav').hidden=true}})();
-const boot=d=>{P=d.map((p,i)=>(p._i=i,p._k=norm(p.n+' '+p.c+' '+p.s),byId[p.id]=p,p));renderCats();render();cartRender();fromHash()};
+const CHARS=[['Bluey','bluey'],['Harry Potter','harry potter'],['Stitch','stitch'],['Disney','disney'],['Princesas','princesas'],['Mickey','mickey'],['Gaturro','gaturro'],['Peppa','peppa'],['El Principito','principito'],['Frozen','frozen'],['Paw Patrol','paw patrol'],['Messi','messi'],['Dinosaurios','dinosaurio'],['Unicornios','unicornio']];
+function rows(){
+ const pool=P.filter(p=>hasPhoto(p)&&!p.v&&['Juegos y juguetes','Libros','A pintar','Kits creativos','Arte y creatividad','Primera infancia'].includes(p.c)&&(p.o||p.p)>=12000&&(p.o||p.p)<=45000);
+ const d=new Date(),seed=d.getFullYear()*400+d.getMonth()*31+d.getDate();let r=seed;const rnd=()=>(r=(r*9301+49297)%233280)/233280;
+ const pick=[],seen={};let guard=0;while(pick.length<12&&pool.length&&guard++<500){const p=pool[Math.floor(rnd()*pool.length)];if(!seen[p.id]){seen[p.id]=1;pick.push(p)}}
+ $('ideas').innerHTML=pick.map(card).join('');
+ $('chars').innerHTML=CHARS.map(([l,q])=>{const n=P.filter(p=>p._k.includes(q)).length;return n?`<button type="button" data-q="${esc(q)}">${esc(l)}<span>${n}</span></button>`:''}).join('');
+}
+const boot=d=>{P=d.map((p,i)=>(p._i=i,p._k=norm(p.n+' '+p.c+' '+p.s),byId[p.id]=p,p));renderCats();render();cartRender();rows();fromHash()};
 window.addEventListener('hashchange',fromHash);
 if(window.VERDUN_DATA)boot(window.VERDUN_DATA);
 else fetch('products.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(boot).catch(()=>{$('items').innerHTML='<p class="empty">No pudimos cargar el catálogo. Escribinos por WhatsApp al 11 3899-0362.</p>'});
