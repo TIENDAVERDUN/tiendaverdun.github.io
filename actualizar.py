@@ -111,8 +111,11 @@ def edades(p, full):
     return a
 
 def imagen(u):
-    u = (u or '').strip()
+    u = re.split(r'[\s,]+', (u or '').strip())[0]
     if u.startswith('//'): u = 'https:' + u
+    if u and not u.startswith(('http', '/')) and not u.endswith('~'):
+        m = re.match(r'(.+?)-(?:\d+-\d+|\d+-0)\.(?:webp|jpg|jpeg|png)$', u)
+        if m: return m.group(1) + '~'
     if u.startswith(CDN):
         core = u[len(CDN):].split('?')[0]
         m = re.match(r'(.+?)-(?:\d+-\d+|\d+-0)\.(?:webp|jpg|jpeg|png)$', core)
@@ -128,7 +131,7 @@ R_PRICE = re.compile(r'class="[^"]*js-price-display[^"]*"[^>]*>([^<]*)<', re.I)
 R_COMP = re.compile(r'class="[^"]*js-compare-price-display[^"]*"([^>]*)>([^<]*)<', re.I)
 R_NAME_T = re.compile(r'<a[^>]+/productos/[^"]*"[^>]*title="([^"]+)"', re.I)
 R_NAME_C = re.compile(r'class="[^"]*(?:js-item-name|item-name)[^"]*"[^>]*>\s*([^<]+?)\s*<', re.I)
-R_IMG = re.compile(r'(?:data-srcset|srcset|data-src|src)="([^"]*mitiendanube\.com/stores/[^" ,]+)', re.I)
+R_IMG = re.compile(r'((?:https?:)?//[a-z0-9.-]*mitiendanube\.com/stores/[^\s"\',]*/products/[^\s"\',]+)', re.I)
 
 def bloques(pagina):
     cortes = [m.start() for m in R_ITEM.finditer(pagina)]
@@ -272,7 +275,7 @@ def main():
                 nombre = tc(v['n']) if v['n'] else f'Opción {k + 1}'
                 o['v'].append([nombre, v['c'], v['p']] if v['c'] > v['p'] else [nombre, v['p']])
             o['p'] = min(x[1] for x in o['v'])
-        img = imagen(it['img']) or prev.get('i')
+        img = imagen(it['img']) or imagen(prev.get('i'))
         if img: o['i'] = img
         a = prev.get('a') if prev else edades(o, full)
         if a: o['a'] = a
