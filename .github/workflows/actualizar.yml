@@ -11,6 +11,7 @@ permissions:
 jobs:
   actualizar:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -19,10 +20,11 @@ jobs:
       - name: Leer la Tiendanube y armar products.json
         run: python actualizar.py
       - name: Guardar los cambios
+        if: always()
         run: |
           git config user.name "Actualizador Verdún"
           git config user.email "actions@users.noreply.github.com"
-          git add products.json
+          git add products.json diagnostico.txt
           if git diff --cached --quiet; then
             echo "No hubo cambios en la Tiendanube."
           else
