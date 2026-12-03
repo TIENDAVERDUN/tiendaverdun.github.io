@@ -171,7 +171,10 @@ def leer_item(bl):
         cp = 0
         mc = R_COMP.search(bl)
         if mc and 'display:none' not in mc.group(1).replace(' ', ''): cp = precio_txt(mc.group(2))
-        if pr: var = [{'n': '', 'p': pr, 'c': cp, 'ok': True, 'img': '', 'plano': True}]
+        sin = False
+        for ms in re.finditer(r'<([a-z]+)([^>]*)>\s*(?:sin stock|agotado)\s*<', bl, re.I):
+            if not re.search(r'display:\s*none|\bhidden\b', ms.group(2), re.I): sin = True
+        if pr: var = [{'n': '', 'p': pr, 'c': cp, 'ok': not sin, 'img': '', 'plano': True}]
     it['var'] = var
     mi = R_IMG.search(bl)
     it['img'] = (var[0]['img'] if var and var[0]['img'] else '') or (mi.group(1) if mi else '')
@@ -197,7 +200,7 @@ def leer_tienda():
                     it = leer_item(bl)
                     if it and it['id'] not in items:
                         items[it['id']] = it; orden.append(it['id']); nuevos += 1
-                        if len(diag) < 3 and it['id']: diag.append(bl[:6000])
+                        if len(diag) < 3 and it['id']: diag.append(bl[:30000])
                 vacias = vacias + 1 if nuevos == 0 else 0
             time.sleep(0.5)
     print(f'Tienda: {len(items)} productos leídos en {n - 1} páginas.')
@@ -228,7 +231,8 @@ def main():
     items, orden, diag = leer_tienda()
     con_precio = sum(1 for i in items.values() if i['var'])
     with open(DIAG, 'w', encoding='utf-8') as f:
-        f.write(f'Leídos {len(items)} productos, {con_precio} con precio.\n\n' + '\n\n=====\n\n'.join(d[:6000] for d in diag[1:3]) +
+        f.write(f'Leídos {len(items)} productos, {con_precio} con precio, {sum(1 for i in items.values() if i["img"])} con foto, '
+                f'{sum(1 for i in items.values() if i["var"] and not any(v["ok"] for v in i["var"]))} sin stock.\n\n' + '\n\n=====\n\n'.join(d[:30000] for d in diag[1:3]) +
                 '\n\n===== comienzo de la página 1 =====\n' + (diag[0][:4000] if diag else ''))
     minimo = max(200, int(len(viejo) * 0.5))
     if con_precio < minimo:
@@ -268,7 +272,7 @@ def main():
                 nombre = tc(v['n']) if v['n'] else f'Opción {k + 1}'
                 o['v'].append([nombre, v['c'], v['p']] if v['c'] > v['p'] else [nombre, v['p']])
             o['p'] = min(x[1] for x in o['v'])
-        img = prev.get('i') or imagen(it['img'])
+        img = imagen(it['img']) or prev.get('i')
         if img: o['i'] = img
         a = prev.get('a') if prev else edades(o, full)
         if a: o['a'] = a
