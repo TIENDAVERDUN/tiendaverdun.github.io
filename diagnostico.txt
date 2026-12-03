@@ -1,4 +1,4 @@
-Leídos 7144 productos, 7012 con precio.
+Leídos 7144 productos, 7012 con precio, 7089 con foto, 2827 sin stock.
 
 <div class="js-item-product item m-top-none-xs" data-product-type="list" data-product-id="72487143" data-component="product-list-item" data-component-value="72487143">
         
@@ -88,7 +88,267 @@ Leídos 7144 productos, 7012 con precio.
 			height="500" 
 	 
 	src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-	data-srcset="//dcdn-us.mitiendanube.com/stores/001/396/399/products/la-calma-de-leon1-fe11a4fc39b50d059916104972252390-50-0.webp 50w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/la-calma-de-leon1-fe11a4fc39b50d059916104972252390-100-0.webp 100w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/la-calma-de-leon1-fe11a4fc39b50d059916104972252390-240-0.webp 240w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/la-calma-de-leon1-fe11a4fc39b50d059916104972252390-320-0.webp 320w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/la-calma-de-leon1-fe11a4fc39b50d059916104972252390-480-0.webp 480w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/la-calma-de-leon1-fe11a4fc39b50d059916104972252390-640-0.webp 640w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/la-calma-de-leon1-fe11a4fc39b50d059916104972252390-1024-1024.webp 1024w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/la-calma-de-leon1-fe11a4fc39b50d059916104972252390-1024-1024.webp 1920w, //dcdn-us
+	data-srcset="//dcdn-us.mitiendanube.com/stores/001/396/399/products/la-calma-de-leon1-fe11a4fc39b50d059916104972252390-50-0.webp 50w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/la-calma-de-leon1-fe11a4fc39b50d059916104972252390-100-0.webp 100w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/la-calma-de-leon1-fe11a4fc39b50d059916104972252390-240-0.webp 240w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/la-calma-de-leon1-fe11a4fc39b50d059916104972252390-320-0.webp 320w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/la-calma-de-leon1-fe11a4fc39b50d059916104972252390-480-0.webp 480w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/la-calma-de-leon1-fe11a4fc39b50d059916104972252390-640-0.webp 640w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/la-calma-de-leon1-fe11a4fc39b50d059916104972252390-1024-1024.webp 1024w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/la-calma-de-leon1-fe11a4fc39b50d059916104972252390-1024-1024.webp 1920w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/la-calma-de-leon1-fe11a4fc39b50d059916104972252390-1024-1024.webp 2560w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/la-calma-de-leon1-fe11a4fc39b50d059916104972252390-1024-1024.webp 3840w" 
+				class="lazyload js-product-item-image-private product-item-image js-item-image lazyload item-image img-absolute img-absolute-centered fade-in item-image-featured" 
+				sizes="(max-width: 768px)50vw, (min-width: 769px)25vw" 
+				data-expand="-10" 
+			alt="LA CALMA DE LEÓN. ABRAZANDO" 
+	/>
+
+                
+                
+                
+                                    <div class="placeholder-fade">
+                    </div>
+                            </a>
+
+                            
+                    
+                                                
+                        
+                        
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<div class="labels js-labels-floating-group" data-store="product-item-labels">
+
+		
+		
+				
+					<div class="js-offer-label-private label js-offer-label item-label item-label-offer product-label label-primary label label-accent" data-store="product-item-offer-label" data-promotion-type="price-discounts" style="display:none;">
+				
+								
+				
+					
+					
+						
+						<span class="label-offer-percentage ">
+							<span class="js-offer-percentage">0</span>%
+						</span>
+													<span class="label-offer-percentage-text "> OFF</span>
+																		</div>
+		
+		
+		
+		
+		
+		
+		
+	</div>
+<span class="hidden" data-store="stock-product-72487143-6"></span>
+<span class="js-free-shipping-combines-config hidden" data-combines="false"></span>
+
+
+                        
+                        
+                        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+		
+				
+		
+		
+		
+		
+					<div class="js-shipping-label-private js-free-shipping-minimum-label label item-label product-label label-bottom label-light text-nowrap " data-store="product-item-label-shipping" data-promotion-type="free-shipping"  style="display: none;">
+															<span class="label-shipping-icon m-right-quarter d-inline-block label-shipping-icon svg-icon-text">
+							<svg class="svg-truck-icon" baseProfile="tiny" xmlns="http://www.w3.org/2000/svg" viewBox="598 -476.1 1792 1792"><path d="M1238 931.9c0-34.7-12.7-64.7-38-90s-55.3-38-90-38-64.7 12.7-90 38-38 55.3-38 90 12.7 64.7 38 90 55.3 38 90 38 64.7-12.7 90-38 38-55.3 38-90zm-384-512h384v-256h-158c-8.7 0-16 3-22 9l-195 195c-6 6-9 13.3-9 22v30zm1280 512c0-34.7-12.7-64.7-38-90s-55.3-38-90-38-64.7 12.7-90 38-38 55.3-38 90 12.7 64.7 38 90 55.3 38 90 38 64.7-12.7 90-38 38-55.3 38-90zm256-1088v1024c0 10-1.3 18.8-4 26.5s-7.2 13.8-13.5 18.5-11.8 8.5-16.5 11.5-12.5 5-23.5 6-18.5 1.7-22.5 2-12.5.3-25.5 0-20.5-.5-22.5-.5c0 70.7-25 131-75 181s-110.3 75-181 75-131-25-181-75-75-110.3-75-181h-384c0 70.7-25 131-75 181s-110.3 75-181 75-131-25-181-75-75-110.3-75-181h-64c-2 0-9.5.2-22.5.5s-21.5.3-25.5 0-11.5-1-22.5-2-18.8-3-23.5-6-10.2-6.8-16.5-11.5-10.8-10.8-13.5-18.5-4-16.5-4-26.5c0-17.3 6.3-32.3 19-45s27.7-19 45-19v-320c0-5.3-.2-17-.5-35s-.3-30.7 0-38 1.2-18.8 2.5-34.5 3.5-28 6.5-37 7.7-19.2 14-30.5 13.8-21.3 22.5-30l198-198c12.7-12.7 29.5-23.3 50.5-32s40.5-13 58.5-13h160v-192c0-17.3 6.3-32.3 19-45s27.7-19 45-19h1024c17.3 0 32.3 6.3 45 19s19 27.7 19 45z"/></svg>
+						</span>
+																		<span class="label-shipping-text d-inline-block line-height-initial font-small">
+																						Envío gratis
+																				</span>
+							</div>
+		
+		
+					                                                    
+		
+<span class="hidden" data-store="stock-product-72487143-6"></span>
+<span class="js-free-shipping-combines-config hidden" data-combines="false"></span>
+
+                        
+                                            
+                                        
+                
+            
+            
+                        </div>
+    </div>
+
+                <div class="item-info-container" data-store="product-item-info-72487143">
+
+                    
+
+
+
+                                                            <div
+                class="js-nubesdk-slot"
+                data-nubesdk-slot="before_product_grid_item_name"
+                data-nubesdk-slot-pick="72487143"                                                                            ></div>
+            
+
+                    <a href="https://verdun.mitiendanube.com/productos/la-calma-de-leon-ed-victoria-conte/" title="LA CALMA DE LEÓN. ABRAZANDO" class="js-item-name item-name" aria-label="LA CALMA DE LEÓN. ABRAZANDO" data-store="product-item-name-72487143">
+                                                    LA CALMA DE LEÓN. ABRAZANDO
+                                            </a>
+
+                    
+
+
+
+                                                            <div
+                class="js-nubesdk-slot"
+                data-nubesdk-slot="after_product_grid_item_name"
+                data-nubesdk-slot-pick="72487143"                                                                            ></div>
+            
+
+                    
+
+
+
+                                                            <div
+                class="js-nubesdk-slot"
+                data-nubesdk-slot="before_product_grid_item_price"
+                data-nubesdk-slot-pick="72487143"                                                                            ></div>
+            
+
+                                                                    <div class="item-price-container m-bottom-quarter " data-store="product-item-price-72487143">
+                                                            <span class="price-compare">
+                                    <span class="js-compare-price-display item-price-compare p-none-left-xs p-right-quarter-xs" style="display:none;">
+                                        $0,00
+                                    </span>
+                                </span>
+                                                        <span class="js-price-display item-price h6" data-product-price="1550000">
+                                                                    $15.500,00
+                                                            </span>
+                        </div>
+                    
+                    
+
+
+
+                                                            <div
+                class="js-nubesdk-slot"
+                data-nubesdk-slot="after_product_grid_item_price"
+                data-nubesdk-slot-pick="72487143"                                                                            ></div>
+            
+
+                    
+
+
+
+                                            
+
+
+
+                    
+                                                        </div>
+                <div class="product-grid-labels">
+                    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+								<div class="js-stock-label-private label js-stock-label item-label product-label label-light font-small" data-store="product-item-label-stock" data-label="Sin stock" style="display:none;">
+																</div>
+		
+				
+		
+		
+		
+		
+		
+		
+		
+<span class="hidden" data-store="stock-product-72487143-6"></span>
+<span class="js-free-shipping-combines-config hidden" data-combines="false"></span>
+
+                </div>
+                            </div>
+        
+
+            
+    
+    <script type="application/ld+json" data-component='structured-data.item'>
+    {
+        "@context": "https://schema.org/",
+        "@type": "Product",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://verdun.mitiendanube.com/productos/la-calma-de-leon-ed-victoria-conte/"
+        },
+        "name": "LA CALMA DE LEÓN. ABRAZANDO",
+        "image": "https://dcdn-us.mitiendanube.com/stores/001/396/399/products/la-calma-de-leon1-fe11a4fc39b50d059916104972252390-480-0.webp",
+        "description": "León es un niño muy sensible que suele enojarse seguido. Cuando esto sucede, siente su cuerpo a punto de estallar, piensa que no lo entienden y reacciona de ...",
+                                    "weight": {
+                "@type": "QuantitativeValue",
+                "unitCode": "KGM",
+                "value": "0.0000"
+            },
+                        "offers": {
+            "@type": "Offer",
+            "url": "https://verdun.mitiendanube.com/productos/la-calma-de-leon-ed-victoria-conte/",
+            "priceCurrency": "ARS",
+            "price": "15500",
+            "availability": "https://schema.org/InStock",
+                        "inventoryLevel": {
+                "@type": "QuantitativeValue",
+                "value": "6"
+            },
+                        "seller": {
+                "@type": "Organization",
+                "name": "VERDUN"
+            }
+        }    }
+    </script>
+
+</div>
+
+    
+    
+    
+    
+
+
+
+
+
+
+
+<div class="span3 item-container m-bottom-half" data-store="product-item-103114932">
+    
 
 =====
 
@@ -180,7 +440,267 @@ Leídos 7144 productos, 7012 con precio.
 			height="1544" 
 	 
 	src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-	data-srcset="//dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-50-0.webp 50w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-100-0.webp 100w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-240-0.webp 240w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-320-0.webp 320w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-480-0.webp 480w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-640-0.webp 640w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-1024-1024.webp 1024w, //dcdn-us.mitiendanube.com/stores/001/396/399/pro
+	data-srcset="//dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-50-0.webp 50w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-100-0.webp 100w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-240-0.webp 240w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-320-0.webp 320w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-480-0.webp 480w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-640-0.webp 640w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-1024-1024.webp 1024w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-1024-1024.webp 1920w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-1024-1024.webp 2560w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-1024-1024.webp 3840w" 
+				class="lazyload js-product-item-image-private product-item-image js-item-image lazyload item-image img-absolute img-absolute-centered fade-in item-image-featured" 
+				sizes="(max-width: 768px)50vw, (min-width: 769px)25vw" 
+				data-expand="-10" 
+			alt="YO PREGUNTO - EDUCACION SEXUAL DESDE LOS PRIMEROS AÑOS - CHIRIMBOTE" 
+	/>
+
+                
+                
+                
+                                    <div class="placeholder-fade">
+                    </div>
+                            </a>
+
+                            
+                    
+                                                
+                        
+                        
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<div class="labels js-labels-floating-group" data-store="product-item-labels">
+
+		
+		
+				
+					<div class="js-offer-label-private label js-offer-label item-label item-label-offer product-label label-primary label label-accent" data-store="product-item-offer-label" data-promotion-type="price-discounts" style="display:none;">
+				
+								
+				
+					
+					
+						
+						<span class="label-offer-percentage ">
+							<span class="js-offer-percentage">0</span>%
+						</span>
+													<span class="label-offer-percentage-text "> OFF</span>
+																		</div>
+		
+		
+		
+		
+		
+		
+		
+	</div>
+<span class="hidden" data-store="stock-product-103114932-3"></span>
+<span class="js-free-shipping-combines-config hidden" data-combines="false"></span>
+
+
+                        
+                        
+                        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+		
+				
+		
+		
+		
+		
+					<div class="js-shipping-label-private js-free-shipping-minimum-label label item-label product-label label-bottom label-light text-nowrap " data-store="product-item-label-shipping" data-promotion-type="free-shipping"  style="display: none;">
+															<span class="label-shipping-icon m-right-quarter d-inline-block label-shipping-icon svg-icon-text">
+							<svg class="svg-truck-icon" baseProfile="tiny" xmlns="http://www.w3.org/2000/svg" viewBox="598 -476.1 1792 1792"><path d="M1238 931.9c0-34.7-12.7-64.7-38-90s-55.3-38-90-38-64.7 12.7-90 38-38 55.3-38 90 12.7 64.7 38 90 55.3 38 90 38 64.7-12.7 90-38 38-55.3 38-90zm-384-512h384v-256h-158c-8.7 0-16 3-22 9l-195 195c-6 6-9 13.3-9 22v30zm1280 512c0-34.7-12.7-64.7-38-90s-55.3-38-90-38-64.7 12.7-90 38-38 55.3-38 90 12.7 64.7 38 90 55.3 38 90 38 64.7-12.7 90-38 38-55.3 38-90zm256-1088v1024c0 10-1.3 18.8-4 26.5s-7.2 13.8-13.5 18.5-11.8 8.5-16.5 11.5-12.5 5-23.5 6-18.5 1.7-22.5 2-12.5.3-25.5 0-20.5-.5-22.5-.5c0 70.7-25 131-75 181s-110.3 75-181 75-131-25-181-75-75-110.3-75-181h-384c0 70.7-25 131-75 181s-110.3 75-181 75-131-25-181-75-75-110.3-75-181h-64c-2 0-9.5.2-22.5.5s-21.5.3-25.5 0-11.5-1-22.5-2-18.8-3-23.5-6-10.2-6.8-16.5-11.5-10.8-10.8-13.5-18.5-4-16.5-4-26.5c0-17.3 6.3-32.3 19-45s27.7-19 45-19v-320c0-5.3-.2-17-.5-35s-.3-30.7 0-38 1.2-18.8 2.5-34.5 3.5-28 6.5-37 7.7-19.2 14-30.5 13.8-21.3 22.5-30l198-198c12.7-12.7 29.5-23.3 50.5-32s40.5-13 58.5-13h160v-192c0-17.3 6.3-32.3 19-45s27.7-19 45-19h1024c17.3 0 32.3 6.3 45 19s19 27.7 19 45z"/></svg>
+						</span>
+																		<span class="label-shipping-text d-inline-block line-height-initial font-small">
+																						Envío gratis
+																				</span>
+							</div>
+		
+		
+					                                                    
+		
+<span class="hidden" data-store="stock-product-103114932-3"></span>
+<span class="js-free-shipping-combines-config hidden" data-combines="false"></span>
+
+                        
+                                            
+                                        
+                
+            
+            
+                        </div>
+    </div>
+
+                <div class="item-info-container" data-store="product-item-info-103114932">
+
+                    
+
+
+
+                                                            <div
+                class="js-nubesdk-slot"
+                data-nubesdk-slot="before_product_grid_item_name"
+                data-nubesdk-slot-pick="103114932"                                                                            ></div>
+            
+
+                    <a href="https://verdun.mitiendanube.com/productos/yo-pregunto-educacion-sexual-desde-los-primeros-anos-chirimbote/" title="YO PREGUNTO - EDUCACION SEXUAL DESDE LOS PRIMEROS AÑOS - CHIRIMBOTE" class="js-item-name item-name" aria-label="YO PREGUNTO - EDUCACION SEXUAL DESDE LOS PRIMEROS AÑOS - CHIRIMBOTE" data-store="product-item-name-103114932">
+                                                    YO PREGUNTO - EDUCACION SEXUAL DESDE LOS...
+                                            </a>
+
+                    
+
+
+
+                                                            <div
+                class="js-nubesdk-slot"
+                data-nubesdk-slot="after_product_grid_item_name"
+                data-nubesdk-slot-pick="103114932"                                                                            ></div>
+            
+
+                    
+
+
+
+                                                            <div
+                class="js-nubesdk-slot"
+                data-nubesdk-slot="before_product_grid_item_price"
+                data-nubesdk-slot-pick="103114932"                                                                            ></div>
+            
+
+                                                                    <div class="item-price-container m-bottom-quarter " data-store="product-item-price-103114932">
+                                                            <span class="price-compare">
+                                    <span class="js-compare-price-display item-price-compare p-none-left-xs p-right-quarter-xs" style="display:none;">
+                                        $0,00
+                                    </span>
+                                </span>
+                                                        <span class="js-price-display item-price h6" data-product-price="1400000">
+                                                                    $14.000,00
+                                                            </span>
+                        </div>
+                    
+                    
+
+
+
+                                                            <div
+                class="js-nubesdk-slot"
+                data-nubesdk-slot="after_product_grid_item_price"
+                data-nubesdk-slot-pick="103114932"                                                                            ></div>
+            
+
+                    
+
+
+
+                                            
+
+
+
+                    
+                                                        </div>
+                <div class="product-grid-labels">
+                    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+								<div class="js-stock-label-private label js-stock-label item-label product-label label-light font-small" data-store="product-item-label-stock" data-label="Sin stock" style="display:none;">
+																</div>
+		
+				
+		
+		
+		
+		
+		
+		
+		
+<span class="hidden" data-store="stock-product-103114932-3"></span>
+<span class="js-free-shipping-combines-config hidden" data-combines="false"></span>
+
+                </div>
+                            </div>
+        
+
+            
+    
+    <script type="application/ld+json" data-component='structured-data.item'>
+    {
+        "@context": "https://schema.org/",
+        "@type": "Product",
+        "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://verdun.mitiendanube.com/productos/yo-pregunto-educacion-sexual-desde-los-primeros-anos-chirimbote/"
+        },
+        "name": "YO PREGUNTO - EDUCACION SEXUAL DESDE LOS PRIMEROS AÑOS - CHIRIMBOTE",
+        "image": "https://dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-480-0.webp",
+        "description": "En el marco de la colección \"ESI para chiques\" decidimos enfocarnos en las primeras infancias. A esas niñeces que empiezan a explorar, preguntar, curiosear, ...",
+                                    "weight": {
+                "@type": "QuantitativeValue",
+                "unitCode": "KGM",
+                "value": "0.0000"
+            },
+                        "offers": {
+            "@type": "Offer",
+            "url": "https://verdun.mitiendanube.com/productos/yo-pregunto-educacion-sexual-desde-los-primeros-anos-chirimbote/",
+            "priceCurrency": "ARS",
+            "price": "14000",
+            "availability": "https://schema.org/InStock",
+                        "inventoryLevel": {
+                "@type": "QuantitativeValue",
+                "value": "3"
+            },
+                        "seller": {
+                "@type": "Organization",
+                "name": "VERDUN"
+            }
+        }    }
+    </script>
+
+</div>
+
+    
+    
+    
+    
+
+
+
+
+
+
+
+<div class="span3 item-container m-bottom-half" data-store="product-item-69471120">
+    
 
 ===== comienzo de la página 1 =====
 <!DOCTYPE html>
