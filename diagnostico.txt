@@ -1,4 +1,4 @@
-Leídos 7144 productos, 7012 con precio, 7089 con foto, 2827 sin stock.
+Leídos 7157 productos, 7025 con precio, 7102 con foto, 2824 sin stock.
 
 <div class="js-item-product item m-top-none-xs" data-product-type="list" data-product-id="72487143" data-component="product-list-item" data-component-value="72487143">
         
@@ -71,7 +71,7 @@ Leídos 7144 productos, 7012 con precio, 7089 con foto, 2827 sin stock.
                             ></div>
             
             <div style="padding-bottom: 100%;" class="js-item-image-padding">
-                <a href="https://verdun.mitiendanube.com/productos/la-calma-de-leon-ed-victoria-conte/" title="LA CALMA DE LEÓN. ABRAZANDO" aria-label="LA CALMA DE LEÓN. ABRAZANDO" class="js-product-item-image-link-private ">
+                <a href="https://verdun.mitiendanube.com/productos/la-calma-de-leon-ed-victoria-conte/?entry_path=category" title="LA CALMA DE LEÓN. ABRAZANDO" aria-label="LA CALMA DE LEÓN. ABRAZANDO" class="js-product-item-image-link-private ">
 
                 
                 
@@ -209,7 +209,7 @@ Leídos 7144 productos, 7012 con precio, 7089 con foto, 2827 sin stock.
                 data-nubesdk-slot-pick="72487143"                                                                            ></div>
             
 
-                    <a href="https://verdun.mitiendanube.com/productos/la-calma-de-leon-ed-victoria-conte/" title="LA CALMA DE LEÓN. ABRAZANDO" class="js-item-name item-name" aria-label="LA CALMA DE LEÓN. ABRAZANDO" data-store="product-item-name-72487143">
+                    <a href="https://verdun.mitiendanube.com/productos/la-calma-de-leon-ed-victoria-conte/?entry_path=category" title="LA CALMA DE LEÓN. ABRAZANDO" class="js-item-name item-name" aria-label="LA CALMA DE LEÓN. ABRAZANDO" data-store="product-item-name-72487143">
                                                     LA CALMA DE LEÓN. ABRAZANDO
                                             </a>
 
@@ -311,13 +311,8 @@ Leídos 7144 productos, 7012 con precio, 7089 con foto, 2827 sin stock.
         },
         "name": "LA CALMA DE LEÓN. ABRAZANDO",
         "image": "https://dcdn-us.mitiendanube.com/stores/001/396/399/products/la-calma-de-leon1-fe11a4fc39b50d059916104972252390-480-0.webp",
-        "description": "León es un niño muy sensible que suele enojarse seguido. Cuando esto sucede, siente su cuerpo a punto de estallar, piensa que no lo entienden y reacciona de ...",
-                                    "weight": {
-                "@type": "QuantitativeValue",
-                "unitCode": "KGM",
-                "value": "0.0000"
-            },
-                        "offers": {
+        "description": "Comprá online LA CALMA DE LEÓN. ABRAZANDO por $15.500,00.",
+                                        "offers": {
             "@type": "Offer",
             "url": "https://verdun.mitiendanube.com/productos/la-calma-de-leon-ed-victoria-conte/",
             "priceCurrency": "ARS",
@@ -423,7 +418,7 @@ Leídos 7144 productos, 7012 con precio, 7089 con foto, 2827 sin stock.
                             ></div>
             
             <div style="padding-bottom: 100%;" class="js-item-image-padding">
-                <a href="https://verdun.mitiendanube.com/productos/yo-pregunto-educacion-sexual-desde-los-primeros-anos-chirimbote/" title="YO PREGUNTO - EDUCACION SEXUAL DESDE LOS PRIMEROS AÑOS - CHIRIMBOTE" aria-label="YO PREGUNTO - EDUCACION SEXUAL DESDE LOS PRIMEROS AÑOS - CHIRIMBOTE" class="js-product-item-image-link-private ">
+                <a href="https://verdun.mitiendanube.com/productos/yo-pregunto-educacion-sexual-desde-los-primeros-anos-chirimbote/?entry_path=category" title="YO PREGUNTO - EDUCACION SEXUAL DESDE LOS PRIMEROS AÑOS - CHIRIMBOTE" aria-label="YO PREGUNTO - EDUCACION SEXUAL DESDE LOS PRIMEROS AÑOS - CHIRIMBOTE" class="js-product-item-image-link-private ">
 
                 
                 
@@ -561,7 +556,7 @@ Leídos 7144 productos, 7012 con precio, 7089 con foto, 2827 sin stock.
                 data-nubesdk-slot-pick="103114932"                                                                            ></div>
             
 
-                    <a href="https://verdun.mitiendanube.com/productos/yo-pregunto-educacion-sexual-desde-los-primeros-anos-chirimbote/" title="YO PREGUNTO - EDUCACION SEXUAL DESDE LOS PRIMEROS AÑOS - CHIRIMBOTE" class="js-item-name item-name" aria-label="YO PREGUNTO - EDUCACION SEXUAL DESDE LOS PRIMEROS AÑOS - CHIRIMBOTE" data-store="product-item-name-103114932">
+                    <a href="https://verdun.mitiendanube.com/productos/yo-pregunto-educacion-sexual-desde-los-primeros-anos-chirimbote/?entry_path=category" title="YO PREGUNTO - EDUCACION SEXUAL DESDE LOS PRIMEROS AÑOS - CHIRIMBOTE" class="js-item-name item-name" aria-label="YO PREGUNTO - EDUCACION SEXUAL DESDE LOS PRIMEROS AÑOS - CHIRIMBOTE" data-store="product-item-name-103114932">
                                                     YO PREGUNTO - EDUCACION SEXUAL DESDE LOS...
                                             </a>
 
@@ -663,13 +658,8 @@ Leídos 7144 productos, 7012 con precio, 7089 con foto, 2827 sin stock.
         },
         "name": "YO PREGUNTO - EDUCACION SEXUAL DESDE LOS PRIMEROS AÑOS - CHIRIMBOTE",
         "image": "https://dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-480-0.webp",
-        "description": "En el marco de la colección \"ESI para chiques\" decidimos enfocarnos en las primeras infancias. A esas niñeces que empiezan a explorar, preguntar, curiosear, ...",
-                                    "weight": {
-                "@type": "QuantitativeValue",
-                "unitCode": "KGM",
-                "value": "0.0000"
-            },
-                        "offers": {
+        "description": "Comprá online YO PREGUNTO - EDUCACION SEXUAL DESDE LOS PRIMEROS AÑOS - CHIRIMBOTE por $14.000,00.",
+                                        "offers": {
             "@type": "Offer",
             "url": "https://verdun.mitiendanube.com/productos/yo-pregunto-educacion-sexual-desde-los-primeros-anos-chirimbote/",
             "priceCurrency": "ARS",
