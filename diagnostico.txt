@@ -1,4 +1,4 @@
-Leídos 7172 productos, 7040 con precio, 7117 con foto, 2837 sin stock.
+Leídos 7194 productos, 7062 con precio, 7139 con foto, 2816 sin stock.
 
 <div class="js-item-product item m-top-none-xs" data-product-type="list" data-product-id="72487143" data-component="product-list-item" data-component-value="72487143">
         
@@ -145,7 +145,7 @@ Leídos 7172 productos, 7040 con precio, 7117 con foto, 2837 sin stock.
 		
 		
 	</div>
-<span class="hidden" data-store="stock-product-72487143-6"></span>
+<span class="hidden" data-store="stock-product-72487143-5"></span>
 <span class="js-free-shipping-combines-config hidden" data-combines="false"></span>
 
 
@@ -185,7 +185,7 @@ Leídos 7172 productos, 7040 con precio, 7117 con foto, 2837 sin stock.
 		
 					                                                    
 		
-<span class="hidden" data-store="stock-product-72487143-6"></span>
+<span class="hidden" data-store="stock-product-72487143-5"></span>
 <span class="js-free-shipping-combines-config hidden" data-combines="false"></span>
 
                         
@@ -292,7 +292,7 @@ Leídos 7172 productos, 7040 con precio, 7117 con foto, 2837 sin stock.
 		
 		
 		
-<span class="hidden" data-store="stock-product-72487143-6"></span>
+<span class="hidden" data-store="stock-product-72487143-5"></span>
 <span class="js-free-shipping-combines-config hidden" data-combines="false"></span>
 
                 </div>
@@ -320,7 +320,7 @@ Leídos 7172 productos, 7040 con precio, 7117 con foto, 2837 sin stock.
             "availability": "https://schema.org/InStock",
                         "inventoryLevel": {
                 "@type": "QuantitativeValue",
-                "value": "6"
+                "value": "5"
             },
                         "seller": {
                 "@type": "Organization",
