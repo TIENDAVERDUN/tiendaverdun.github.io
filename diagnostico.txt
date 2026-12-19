@@ -1,4 +1,4 @@
-Leídos 7194 productos, 7062 con precio, 7139 con foto, 2829 sin stock.
+Leídos 7215 productos, 7083 con precio, 7160 con foto, 2832 sin stock.
 
 <div class="js-item-product item m-top-none-xs" data-product-type="list" data-product-id="72487143" data-component="product-list-item" data-component-value="72487143">
         
@@ -71,8 +71,8 @@ Leídos 7194 productos, 7062 con precio, 7139 con foto, 2829 sin stock.
                             ></div>
             
             <div style="padding-bottom: 100%;" class="js-item-image-padding">
-                <a href="https://verdun.mitiendanube.com/productos/la-calma-de-leon-ed-victoria-conte/?entry_path=category" title="LA CALMA DE LEÓN. ABRAZANDO" aria-label="LA CALMA DE LEÓN. ABRAZANDO" class="js-product-item-image-link-private ">
-
+                                <a href="https://verdun.mitiendanube.com/productos/la-calma-de-leon-ed-victoria-conte/?entry_path=category" title="LA CALMA DE LEÓN. ABRAZANDO" aria-label="LA CALMA DE LEÓN. ABRAZANDO" class="js-product-item-image-link-private ">
+            
                 
                 
                     
@@ -100,8 +100,8 @@ Leídos 7194 productos, 7062 con precio, 7139 con foto, 2829 sin stock.
                 
                                     <div class="placeholder-fade">
                     </div>
-                            </a>
-
+                                            </a>
+            
                             
                     
                                                 
@@ -144,9 +144,11 @@ Leídos 7194 productos, 7062 con precio, 7139 con foto, 2829 sin stock.
 		
 		
 		
+		
+		
 	</div>
-<span class="hidden" data-store="stock-product-72487143-5"></span>
-<span class="js-free-shipping-combines-config hidden" data-combines="false"></span>
+	<span class="hidden" data-store="stock-product-72487143-5"></span>
+	<span class="js-free-shipping-combines-config hidden" data-combines="false"></span>
 
 
                         
@@ -173,6 +175,8 @@ Leídos 7194 productos, 7062 con precio, 7139 con foto, 2829 sin stock.
 		
 		
 		
+		
+		
 					<div class="js-shipping-label-private js-free-shipping-minimum-label label item-label product-label label-bottom label-light text-nowrap " data-store="product-item-label-shipping" data-promotion-type="free-shipping"  style="display: none;">
 															<span class="label-shipping-icon m-right-quarter d-inline-block label-shipping-icon svg-icon-text">
 							<svg class="svg-truck-icon" baseProfile="tiny" xmlns="http://www.w3.org/2000/svg" viewBox="598 -476.1 1792 1792"><path d="M1238 931.9c0-34.7-12.7-64.7-38-90s-55.3-38-90-38-64.7 12.7-90 38-38 55.3-38 90 12.7 64.7 38 90 55.3 38 90 38 64.7-12.7 90-38 38-55.3 38-90zm-384-512h384v-256h-158c-8.7 0-16 3-22 9l-195 195c-6 6-9 13.3-9 22v30zm1280 512c0-34.7-12.7-64.7-38-90s-55.3-38-90-38-64.7 12.7-90 38-38 55.3-38 90 12.7 64.7 38 90 55.3 38 90 38 64.7-12.7 90-38 38-55.3 38-90zm256-1088v1024c0 10-1.3 18.8-4 26.5s-7.2 13.8-13.5 18.5-11.8 8.5-16.5 11.5-12.5 5-23.5 6-18.5 1.7-22.5 2-12.5.3-25.5 0-20.5-.5-22.5-.5c0 70.7-25 131-75 181s-110.3 75-181 75-131-25-181-75-75-110.3-75-181h-384c0 70.7-25 131-75 181s-110.3 75-181 75-131-25-181-75-75-110.3-75-181h-64c-2 0-9.5.2-22.5.5s-21.5.3-25.5 0-11.5-1-22.5-2-18.8-3-23.5-6-10.2-6.8-16.5-11.5-10.8-10.8-13.5-18.5-4-16.5-4-26.5c0-17.3 6.3-32.3 19-45s27.7-19 45-19v-320c0-5.3-.2-17-.5-35s-.3-30.7 0-38 1.2-18.8 2.5-34.5 3.5-28 6.5-37 7.7-19.2 14-30.5 13.8-21.3 22.5-30l198-198c12.7-12.7 29.5-23.3 50.5-32s40.5-13 58.5-13h160v-192c0-17.3 6.3-32.3 19-45s27.7-19 45-19h1024c17.3 0 32.3 6.3 45 19s19 27.7 19 45z"/></svg>
@@ -185,8 +189,8 @@ Leídos 7194 productos, 7062 con precio, 7139 con foto, 2829 sin stock.
 		
 					                                                    
 		
-<span class="hidden" data-store="stock-product-72487143-5"></span>
-<span class="js-free-shipping-combines-config hidden" data-combines="false"></span>
+	<span class="hidden" data-store="stock-product-72487143-5"></span>
+	<span class="js-free-shipping-combines-config hidden" data-combines="false"></span>
 
                         
                                             
@@ -292,8 +296,10 @@ Leídos 7194 productos, 7062 con precio, 7139 con foto, 2829 sin stock.
 		
 		
 		
-<span class="hidden" data-store="stock-product-72487143-5"></span>
-<span class="js-free-shipping-combines-config hidden" data-combines="false"></span>
+		
+		
+	<span class="hidden" data-store="stock-product-72487143-5"></span>
+	<span class="js-free-shipping-combines-config hidden" data-combines="false"></span>
 
                 </div>
                             </div>
@@ -418,8 +424,8 @@ Leídos 7194 productos, 7062 con precio, 7139 con foto, 2829 sin stock.
                             ></div>
             
             <div style="padding-bottom: 100%;" class="js-item-image-padding">
-                <a href="https://verdun.mitiendanube.com/productos/yo-pregunto-educacion-sexual-desde-los-primeros-anos-chirimbote/?entry_path=category" title="YO PREGUNTO - EDUCACION SEXUAL DESDE LOS PRIMEROS AÑOS - CHIRIMBOTE" aria-label="YO PREGUNTO - EDUCACION SEXUAL DESDE LOS PRIMEROS AÑOS - CHIRIMBOTE" class="js-product-item-image-link-private ">
-
+                                <a href="https://verdun.mitiendanube.com/productos/yo-pregunto-educacion-sexual-desde-los-primeros-anos-chirimbote/?entry_path=category" title="YO PREGUNTO - EDUCACION SEXUAL DESDE LOS PRIMEROS AÑOS - CHIRIMBOTE" aria-label="YO PREGUNTO - EDUCACION SEXUAL DESDE LOS PRIMEROS AÑOS - CHIRIMBOTE" class="js-product-item-image-link-private ">
+            
                 
                 
                     
@@ -447,8 +453,8 @@ Leídos 7194 productos, 7062 con precio, 7139 con foto, 2829 sin stock.
                 
                                     <div class="placeholder-fade">
                     </div>
-                            </a>
-
+                                            </a>
+            
                             
                     
                                                 
@@ -491,9 +497,11 @@ Leídos 7194 productos, 7062 con precio, 7139 con foto, 2829 sin stock.
 		
 		
 		
+		
+		
 	</div>
-<span class="hidden" data-store="stock-product-103114932-3"></span>
-<span class="js-free-shipping-combines-config hidden" data-combines="false"></span>
+	<span class="hidden" data-store="stock-product-103114932-3"></span>
+	<span class="js-free-shipping-combines-config hidden" data-combines="false"></span>
 
 
                         
@@ -520,6 +528,8 @@ Leídos 7194 productos, 7062 con precio, 7139 con foto, 2829 sin stock.
 		
 		
 		
+		
+		
 					<div class="js-shipping-label-private js-free-shipping-minimum-label label item-label product-label label-bottom label-light text-nowrap " data-store="product-item-label-shipping" data-promotion-type="free-shipping"  style="display: none;">
 															<span class="label-shipping-icon m-right-quarter d-inline-block label-shipping-icon svg-icon-text">
 							<svg class="svg-truck-icon" baseProfile="tiny" xmlns="http://www.w3.org/2000/svg" viewBox="598 -476.1 1792 1792"><path d="M1238 931.9c0-34.7-12.7-64.7-38-90s-55.3-38-90-38-64.7 12.7-90 38-38 55.3-38 90 12.7 64.7 38 90 55.3 38 90 38 64.7-12.7 90-38 38-55.3 38-90zm-384-512h384v-256h-158c-8.7 0-16 3-22 9l-195 195c-6 6-9 13.3-9 22v30zm1280 512c0-34.7-12.7-64.7-38-90s-55.3-38-90-38-64.7 12.7-90 38-38 55.3-38 90 12.7 64.7 38 90 55.3 38 90 38 64.7-12.7 90-38 38-55.3 38-90zm256-1088v1024c0 10-1.3 18.8-4 26.5s-7.2 13.8-13.5 18.5-11.8 8.5-16.5 11.5-12.5 5-23.5 6-18.5 1.7-22.5 2-12.5.3-25.5 0-20.5-.5-22.5-.5c0 70.7-25 131-75 181s-110.3 75-181 75-131-25-181-75-75-110.3-75-181h-384c0 70.7-25 131-75 181s-110.3 75-181 75-131-25-181-75-75-110.3-75-181h-64c-2 0-9.5.2-22.5.5s-21.5.3-25.5 0-11.5-1-22.5-2-18.8-3-23.5-6-10.2-6.8-16.5-11.5-10.8-10.8-13.5-18.5-4-16.5-4-26.5c0-17.3 6.3-32.3 19-45s27.7-19 45-19v-320c0-5.3-.2-17-.5-35s-.3-30.7 0-38 1.2-18.8 2.5-34.5 3.5-28 6.5-37 7.7-19.2 14-30.5 13.8-21.3 22.5-30l198-198c12.7-12.7 29.5-23.3 50.5-32s40.5-13 58.5-13h160v-192c0-17.3 6.3-32.3 19-45s27.7-19 45-19h1024c17.3 0 32.3 6.3 45 19s19 27.7 19 45z"/></svg>
@@ -532,8 +542,8 @@ Leídos 7194 productos, 7062 con precio, 7139 con foto, 2829 sin stock.
 		
 					                                                    
 		
-<span class="hidden" data-store="stock-product-103114932-3"></span>
-<span class="js-free-shipping-combines-config hidden" data-combines="false"></span>
+	<span class="hidden" data-store="stock-product-103114932-3"></span>
+	<span class="js-free-shipping-combines-config hidden" data-combines="false"></span>
 
                         
                                             
@@ -639,8 +649,10 @@ Leídos 7194 productos, 7062 con precio, 7139 con foto, 2829 sin stock.
 		
 		
 		
-<span class="hidden" data-store="stock-product-103114932-3"></span>
-<span class="js-free-shipping-combines-config hidden" data-combines="false"></span>
+		
+		
+	<span class="hidden" data-store="stock-product-103114932-3"></span>
+	<span class="js-free-shipping-combines-config hidden" data-combines="false"></span>
 
                 </div>
                             </div>
