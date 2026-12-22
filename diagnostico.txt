@@ -1,4 +1,4 @@
-Leídos 7215 productos, 7083 con precio, 7160 con foto, 2838 sin stock.
+Leídos 7219 productos, 7087 con precio, 7164 con foto, 2835 sin stock.
 
 <div class="js-item-product item m-top-none-xs" data-product-type="list" data-product-id="72487143" data-component="product-list-item" data-component-value="72487143">
         
