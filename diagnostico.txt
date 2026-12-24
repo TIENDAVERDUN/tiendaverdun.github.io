@@ -1,4 +1,4 @@
-Leídos 7226 productos, 7093 con precio, 7171 con foto, 2853 sin stock.
+Leídos 7227 productos, 7094 con precio, 7172 con foto, 2838 sin stock.
 
 <div class="js-item-product item m-top-none-xs" data-product-type="list" data-product-id="72487143" data-component="product-list-item" data-component-value="72487143">
         
@@ -71,7 +71,7 @@ Leídos 7226 productos, 7093 con precio, 7171 con foto, 2853 sin stock.
                             ></div>
             
             <div style="padding-bottom: 100%;" class="js-item-image-padding">
-                                <a href="https://verdun.mitiendanube.com/productos/la-calma-de-leon-ed-victoria-conte/?entry_path=category" title="LA CALMA DE LEÓN. ABRAZANDO" aria-label="LA CALMA DE LEÓN. ABRAZANDO" class="js-product-item-image-link-private ">
+                                <a href="https://verdun.mitiendanube.com/productos/la-calma-de-leon-ed-victoria-conte/" title="LA CALMA DE LEÓN. ABRAZANDO" aria-label="LA CALMA DE LEÓN. ABRAZANDO" class="js-product-item-image-link-private ">
             
                 
                 
@@ -213,7 +213,7 @@ Leídos 7226 productos, 7093 con precio, 7171 con foto, 2853 sin stock.
                 data-nubesdk-slot-pick="72487143"                                                                            ></div>
             
 
-                    <a href="https://verdun.mitiendanube.com/productos/la-calma-de-leon-ed-victoria-conte/?entry_path=category" title="LA CALMA DE LEÓN. ABRAZANDO" class="js-item-name item-name" aria-label="LA CALMA DE LEÓN. ABRAZANDO" data-store="product-item-name-72487143">
+                    <a href="https://verdun.mitiendanube.com/productos/la-calma-de-leon-ed-victoria-conte/" title="LA CALMA DE LEÓN. ABRAZANDO" class="js-item-name item-name" aria-label="LA CALMA DE LEÓN. ABRAZANDO" data-store="product-item-name-72487143">
                                                     LA CALMA DE LEÓN. ABRAZANDO
                                             </a>
 
@@ -317,8 +317,13 @@ Leídos 7226 productos, 7093 con precio, 7171 con foto, 2853 sin stock.
         },
         "name": "LA CALMA DE LEÓN. ABRAZANDO",
         "image": "https://dcdn-us.mitiendanube.com/stores/001/396/399/products/la-calma-de-leon1-fe11a4fc39b50d059916104972252390-480-0.webp",
-        "description": "Comprá online LA CALMA DE LEÓN. ABRAZANDO por $15.500,00.",
-                                        "offers": {
+        "description": "León es un niño muy sensible que suele enojarse seguido. Cuando esto sucede, siente su cuerpo a punto de estallar, piensa que no lo entienden y reacciona de ...",
+                                    "weight": {
+                "@type": "QuantitativeValue",
+                "unitCode": "KGM",
+                "value": "0.0000"
+            },
+                        "offers": {
             "@type": "Offer",
             "url": "https://verdun.mitiendanube.com/productos/la-calma-de-leon-ed-victoria-conte/",
             "priceCurrency": "ARS",
@@ -348,12 +353,12 @@ Leídos 7226 productos, 7093 con precio, 7171 con foto, 2853 sin stock.
 
 
 
-<div class="span3 item-container m-bottom-half" data-store="product-item-103114932">
+<div class="span3 item-container m-bottom-half" data-store="product-item-68272442">
     
 
 =====
 
-<div class="js-item-product item m-top-none-xs" data-product-type="list" data-product-id="103114932" data-component="product-list-item" data-component-value="103114932">
+<div class="js-item-product item m-top-none-xs" data-product-type="list" data-product-id="68272442" data-component="product-list-item" data-component-value="68272442">
         
                 
                 
@@ -372,7 +377,7 @@ Leídos 7226 productos, 7093 con precio, 7171 con foto, 2853 sin stock.
 
 
 
-<div class="js-product-item-image-container-private  product-item-image-container js-item-image-container item-image-container" data-store="product-item-image-103114932" data-images-url="">
+<div class="js-product-item-image-container-private  product-item-image-container js-item-image-container item-image-container" data-store="product-item-image-68272442" data-images-url="">
     
 
 
@@ -380,51 +385,51 @@ Leídos 7226 productos, 7093 con precio, 7171 con foto, 2853 sin stock.
                                                             <div
                 class="js-nubesdk-slot"
                 data-nubesdk-slot="product_grid_item_image_top_left"
-                data-nubesdk-slot-pick="103114932"                                                                style="position: absolute; z-index: 99; top: 0; left: 0;"
+                data-nubesdk-slot-pick="68272442"                                                                style="position: absolute; z-index: 99; top: 0; left: 0;"
                             ></div>
                                                                     <div
                 class="js-nubesdk-slot"
                 data-nubesdk-slot="product_grid_item_image_top_right"
-                data-nubesdk-slot-pick="103114932"                                                                style="position: absolute; z-index: 99; top: 0; right: 0;"
+                data-nubesdk-slot-pick="68272442"                                                                style="position: absolute; z-index: 99; top: 0; right: 0;"
                             ></div>
                                                                     <div
                 class="js-nubesdk-slot"
                 data-nubesdk-slot="product_grid_item_image_bottom_left"
-                data-nubesdk-slot-pick="103114932"                                                                style="position: absolute; z-index: 99; bottom: 0; left: 0;"
+                data-nubesdk-slot-pick="68272442"                                                                style="position: absolute; z-index: 99; bottom: 0; left: 0;"
                             ></div>
                                                                     <div
                 class="js-nubesdk-slot"
                 data-nubesdk-slot="product_grid_item_image_bottom_right"
-                data-nubesdk-slot-pick="103114932"                                                                style="position: absolute; z-index: 99; bottom: 0; right: 0;"
+                data-nubesdk-slot-pick="68272442"                                                                style="position: absolute; z-index: 99; bottom: 0; right: 0;"
                             ></div>
                                                                     <div
                 class="js-nubesdk-slot"
                 data-nubesdk-slot="product_grid_item_image_top_center"
-                data-nubesdk-slot-pick="103114932"                                                                style="position: absolute; z-index: 99; top: 0; left: 50%; transform: translateX(-50%);"
+                data-nubesdk-slot-pick="68272442"                                                                style="position: absolute; z-index: 99; top: 0; left: 50%; transform: translateX(-50%);"
                             ></div>
                                                                     <div
                 class="js-nubesdk-slot"
                 data-nubesdk-slot="product_grid_item_image_bottom_center"
-                data-nubesdk-slot-pick="103114932"                                                                style="position: absolute; z-index: 99; bottom: 0; left: 50%; transform: translateX(-50%);"
+                data-nubesdk-slot-pick="68272442"                                                                style="position: absolute; z-index: 99; bottom: 0; left: 50%; transform: translateX(-50%);"
                             ></div>
                                                                     <div
                 class="js-nubesdk-slot"
                 data-nubesdk-slot="product_grid_item_image_center_left"
-                data-nubesdk-slot-pick="103114932"                                                                style="position: absolute; z-index: 99; left: 0; top: 50%; transform: translateY(-50%);"
+                data-nubesdk-slot-pick="68272442"                                                                style="position: absolute; z-index: 99; left: 0; top: 50%; transform: translateY(-50%);"
                             ></div>
                                                                     <div
                 class="js-nubesdk-slot"
                 data-nubesdk-slot="product_grid_item_image_center_right"
-                data-nubesdk-slot-pick="103114932"                                                                style="position: absolute; z-index: 99; right: 0; top: 50%; transform: translateY(-50%);"
+                data-nubesdk-slot-pick="68272442"                                                                style="position: absolute; z-index: 99; right: 0; top: 50%; transform: translateY(-50%);"
                             ></div>
                                                                     <div
                 class="js-nubesdk-slot"
                 data-nubesdk-slot="product_grid_item_image_center_center"
-                data-nubesdk-slot-pick="103114932"                                                                style="position: absolute; z-index: 99; top: 50%; left: 50%; transform: translate(-50%, -50%);"
+                data-nubesdk-slot-pick="68272442"                                                                style="position: absolute; z-index: 99; top: 50%; left: 50%; transform: translate(-50%, -50%);"
                             ></div>
             
             <div style="padding-bottom: 100%;" class="js-item-image-padding">
-                                <a href="https://verdun.mitiendanube.com/productos/yo-pregunto-educacion-sexual-desde-los-primeros-anos-chirimbote/?entry_path=category" title="YO PREGUNTO - EDUCACION SEXUAL DESDE LOS PRIMEROS AÑOS - CHIRIMBOTE" aria-label="YO PREGUNTO - EDUCACION SEXUAL DESDE LOS PRIMEROS AÑOS - CHIRIMBOTE" class="js-product-item-image-link-private ">
+                                <a href="https://verdun.mitiendanube.com/productos/tempera-solida-fluo-sifap-x-6-unidades/" title="TEMPERA SOLIDA FLUO SIFAP x 6 unidades" aria-label="TEMPERA SOLIDA FLUO SIFAP x 6 unidades" class="js-product-item-image-link-private ">
             
                 
                 
@@ -436,16 +441,16 @@ Leídos 7226 productos, 7093 con precio, 7171 con foto, 2853 sin stock.
 																																																													
 
 <img 
-				width="1544" 
+				width="1024" 
 	 
-			height="1544" 
+			height="1024" 
 	 
 	src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw=="
-	data-srcset="//dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-50-0.webp 50w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-100-0.webp 100w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-240-0.webp 240w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-320-0.webp 320w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-480-0.webp 480w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-640-0.webp 640w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-1024-1024.webp 1024w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-1024-1024.webp 1920w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-1024-1024.webp 2560w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-1024-1024.webp 3840w" 
+	data-srcset="//dcdn-us.mitiendanube.com/stores/001/396/399/products/__0004_fluo1-234f5a95c2e3286efd16051465128825-50-0.webp 50w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/__0004_fluo1-234f5a95c2e3286efd16051465128825-100-0.webp 100w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/__0004_fluo1-234f5a95c2e3286efd16051465128825-240-0.webp 240w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/__0004_fluo1-234f5a95c2e3286efd16051465128825-320-0.webp 320w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/__0004_fluo1-234f5a95c2e3286efd16051465128825-480-0.webp 480w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/__0004_fluo1-234f5a95c2e3286efd16051465128825-640-0.webp 640w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/__0004_fluo1-234f5a95c2e3286efd16051465128825-1024-1024.webp 1024w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/__0004_fluo1-234f5a95c2e3286efd16051465128825-1024-1024.webp 1920w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/__0004_fluo1-234f5a95c2e3286efd16051465128825-1024-1024.webp 2560w, //dcdn-us.mitiendanube.com/stores/001/396/399/products/__0004_fluo1-234f5a95c2e3286efd16051465128825-1024-1024.webp 3840w" 
 				class="lazyload js-product-item-image-private product-item-image js-item-image lazyload item-image img-absolute img-absolute-centered fade-in item-image-featured" 
 				sizes="(max-width: 768px)50vw, (min-width: 769px)25vw" 
 				data-expand="-10" 
-			alt="YO PREGUNTO - EDUCACION SEXUAL DESDE LOS PRIMEROS AÑOS - CHIRIMBOTE" 
+			alt="TEMPERA SOLIDA FLUO SIFAP x 6 unidades" 
 	/>
 
                 
@@ -500,7 +505,7 @@ Leídos 7226 productos, 7093 con precio, 7171 con foto, 2853 sin stock.
 		
 		
 	</div>
-	<span class="hidden" data-store="stock-product-103114932-3"></span>
+	<span class="hidden" data-store="stock-product-68272442-3"></span>
 	<span class="js-free-shipping-combines-config hidden" data-combines="false"></span>
 
 
@@ -542,7 +547,7 @@ Leídos 7226 productos, 7093 con precio, 7171 con foto, 2853 sin stock.
 		
 					                                                    
 		
-	<span class="hidden" data-store="stock-product-103114932-3"></span>
+	<span class="hidden" data-store="stock-product-68272442-3"></span>
 	<span class="js-free-shipping-combines-config hidden" data-combines="false"></span>
 
                         
@@ -554,7 +559,7 @@ Leídos 7226 productos, 7093 con precio, 7171 con foto, 2853 sin stock.
                         </div>
     </div>
 
-                <div class="item-info-container" data-store="product-item-info-103114932">
+                <div class="item-info-container" data-store="product-item-info-68272442">
 
                     
 
@@ -563,11 +568,11 @@ Leídos 7226 productos, 7093 con precio, 7171 con foto, 2853 sin stock.
                                                             <div
                 class="js-nubesdk-slot"
                 data-nubesdk-slot="before_product_grid_item_name"
-                data-nubesdk-slot-pick="103114932"                                                                            ></div>
+                data-nubesdk-slot-pick="68272442"                                                                            ></div>
             
 
-                    <a href="https://verdun.mitiendanube.com/productos/yo-pregunto-educacion-sexual-desde-los-primeros-anos-chirimbote/?entry_path=category" title="YO PREGUNTO - EDUCACION SEXUAL DESDE LOS PRIMEROS AÑOS - CHIRIMBOTE" class="js-item-name item-name" aria-label="YO PREGUNTO - EDUCACION SEXUAL DESDE LOS PRIMEROS AÑOS - CHIRIMBOTE" data-store="product-item-name-103114932">
-                                                    YO PREGUNTO - EDUCACION SEXUAL DESDE LOS...
+                    <a href="https://verdun.mitiendanube.com/productos/tempera-solida-fluo-sifap-x-6-unidades/" title="TEMPERA SOLIDA FLUO SIFAP x 6 unidades" class="js-item-name item-name" aria-label="TEMPERA SOLIDA FLUO SIFAP x 6 unidades" data-store="product-item-name-68272442">
+                                                    TEMPERA SOLIDA FLUO SIFAP x 6 unidades
                                             </a>
 
                     
@@ -577,7 +582,7 @@ Leídos 7226 productos, 7093 con precio, 7171 con foto, 2853 sin stock.
                                                             <div
                 class="js-nubesdk-slot"
                 data-nubesdk-slot="after_product_grid_item_name"
-                data-nubesdk-slot-pick="103114932"                                                                            ></div>
+                data-nubesdk-slot-pick="68272442"                                                                            ></div>
             
 
                     
@@ -587,17 +592,17 @@ Leídos 7226 productos, 7093 con precio, 7171 con foto, 2853 sin stock.
                                                             <div
                 class="js-nubesdk-slot"
                 data-nubesdk-slot="before_product_grid_item_price"
-                data-nubesdk-slot-pick="103114932"                                                                            ></div>
+                data-nubesdk-slot-pick="68272442"                                                                            ></div>
             
 
-                                                                    <div class="item-price-container m-bottom-quarter " data-store="product-item-price-103114932">
+                                                                    <div class="item-price-container m-bottom-quarter " data-store="product-item-price-68272442">
                                                             <span class="price-compare">
                                     <span class="js-compare-price-display item-price-compare p-none-left-xs p-right-quarter-xs" style="display:none;">
                                         $0,00
                                     </span>
                                 </span>
-                                                        <span class="js-price-display item-price h6" data-product-price="1400000">
-                                                                    $14.000,00
+                                                        <span class="js-price-display item-price h6" data-product-price="1360000">
+                                                                    $13.600,00
                                                             </span>
                         </div>
                     
@@ -608,7 +613,7 @@ Leídos 7226 productos, 7093 con precio, 7171 con foto, 2853 sin stock.
                                                             <div
                 class="js-nubesdk-slot"
                 data-nubesdk-slot="after_product_grid_item_price"
-                data-nubesdk-slot-pick="103114932"                                                                            ></div>
+                data-nubesdk-slot-pick="68272442"                                                                            ></div>
             
 
                     
@@ -651,7 +656,7 @@ Leídos 7226 productos, 7093 con precio, 7171 con foto, 2853 sin stock.
 		
 		
 		
-	<span class="hidden" data-store="stock-product-103114932-3"></span>
+	<span class="hidden" data-store="stock-product-68272442-3"></span>
 	<span class="js-free-shipping-combines-config hidden" data-combines="false"></span>
 
                 </div>
@@ -666,16 +671,22 @@ Leídos 7226 productos, 7093 con precio, 7171 con foto, 2853 sin stock.
         "@type": "Product",
         "mainEntityOfPage": {
             "@type": "WebPage",
-            "@id": "https://verdun.mitiendanube.com/productos/yo-pregunto-educacion-sexual-desde-los-primeros-anos-chirimbote/"
+            "@id": "https://verdun.mitiendanube.com/productos/tempera-solida-fluo-sifap-x-6-unidades/"
         },
-        "name": "YO PREGUNTO - EDUCACION SEXUAL DESDE LOS PRIMEROS AÑOS - CHIRIMBOTE",
-        "image": "https://dcdn-us.mitiendanube.com/stores/001/396/399/products/yo-pregunto1-b468877c41d19cc7e116362286820852-480-0.webp",
-        "description": "Comprá online YO PREGUNTO - EDUCACION SEXUAL DESDE LOS PRIMEROS AÑOS - CHIRIMBOTE por $14.000,00.",
-                                        "offers": {
+        "name": "TEMPERA SOLIDA FLUO SIFAP x 6 unidades",
+        "image": "https://dcdn-us.mitiendanube.com/stores/001/396/399/products/__0004_fluo1-234f5a95c2e3286efd16051465128825-480-0.webp",
+        "description": "DESCUBRÍ UNA NUEVA FORMA DE PINTAR   * No tóxico   * Listo para usar   * No mancha (lavable)  *Rinde mucho más cada unidad, como un pote de 200ml  ",
+                "sku": "139",
+                                    "weight": {
+                "@type": "QuantitativeValue",
+                "unitCode": "KGM",
+                "value": "0.0100"
+            },
+                        "offers": {
             "@type": "Offer",
-            "url": "https://verdun.mitiendanube.com/productos/yo-pregunto-educacion-sexual-desde-los-primeros-anos-chirimbote/",
+            "url": "https://verdun.mitiendanube.com/productos/tempera-solida-fluo-sifap-x-6-unidades/",
             "priceCurrency": "ARS",
-            "price": "14000",
+            "price": "13600",
             "availability": "https://schema.org/InStock",
                         "inventoryLevel": {
                 "@type": "QuantitativeValue",
@@ -701,7 +712,7 @@ Leídos 7226 productos, 7093 con precio, 7171 con foto, 2853 sin stock.
 
 
 
-<div class="span3 item-container m-bottom-half" data-store="product-item-69471120">
+<div class="span3 item-container m-bottom-half" data-store="product-item-103114932">
     
 
 ===== comienzo de la página 1 =====
