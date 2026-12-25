@@ -1,4 +1,4 @@
-Leídos 7227 productos, 7094 con precio, 7172 con foto, 2838 sin stock.
+Leídos 7239 productos, 7106 con precio, 7184 con foto, 2848 sin stock.
 
 <div class="js-item-product item m-top-none-xs" data-product-type="list" data-product-id="72487143" data-component="product-list-item" data-component-value="72487143">
         
@@ -71,7 +71,7 @@ Leídos 7227 productos, 7094 con precio, 7172 con foto, 2838 sin stock.
                             ></div>
             
             <div style="padding-bottom: 100%;" class="js-item-image-padding">
-                                <a href="https://verdun.mitiendanube.com/productos/la-calma-de-leon-ed-victoria-conte/" title="LA CALMA DE LEÓN. ABRAZANDO" aria-label="LA CALMA DE LEÓN. ABRAZANDO" class="js-product-item-image-link-private ">
+                                <a href="https://verdun.mitiendanube.com/productos/la-calma-de-leon-ed-victoria-conte/?entry_path=category" title="LA CALMA DE LEÓN. ABRAZANDO" aria-label="LA CALMA DE LEÓN. ABRAZANDO" class="js-product-item-image-link-private ">
             
                 
                 
@@ -213,7 +213,7 @@ Leídos 7227 productos, 7094 con precio, 7172 con foto, 2838 sin stock.
                 data-nubesdk-slot-pick="72487143"                                                                            ></div>
             
 
-                    <a href="https://verdun.mitiendanube.com/productos/la-calma-de-leon-ed-victoria-conte/" title="LA CALMA DE LEÓN. ABRAZANDO" class="js-item-name item-name" aria-label="LA CALMA DE LEÓN. ABRAZANDO" data-store="product-item-name-72487143">
+                    <a href="https://verdun.mitiendanube.com/productos/la-calma-de-leon-ed-victoria-conte/?entry_path=category" title="LA CALMA DE LEÓN. ABRAZANDO" class="js-item-name item-name" aria-label="LA CALMA DE LEÓN. ABRAZANDO" data-store="product-item-name-72487143">
                                                     LA CALMA DE LEÓN. ABRAZANDO
                                             </a>
 
@@ -317,13 +317,8 @@ Leídos 7227 productos, 7094 con precio, 7172 con foto, 2838 sin stock.
         },
         "name": "LA CALMA DE LEÓN. ABRAZANDO",
         "image": "https://dcdn-us.mitiendanube.com/stores/001/396/399/products/la-calma-de-leon1-fe11a4fc39b50d059916104972252390-480-0.webp",
-        "description": "León es un niño muy sensible que suele enojarse seguido. Cuando esto sucede, siente su cuerpo a punto de estallar, piensa que no lo entienden y reacciona de ...",
-                                    "weight": {
-                "@type": "QuantitativeValue",
-                "unitCode": "KGM",
-                "value": "0.0000"
-            },
-                        "offers": {
+        "description": "Comprá online LA CALMA DE LEÓN. ABRAZANDO por $15.500,00.",
+                                        "offers": {
             "@type": "Offer",
             "url": "https://verdun.mitiendanube.com/productos/la-calma-de-leon-ed-victoria-conte/",
             "priceCurrency": "ARS",
@@ -429,7 +424,7 @@ Leídos 7227 productos, 7094 con precio, 7172 con foto, 2838 sin stock.
                             ></div>
             
             <div style="padding-bottom: 100%;" class="js-item-image-padding">
-                                <a href="https://verdun.mitiendanube.com/productos/tempera-solida-fluo-sifap-x-6-unidades/" title="TEMPERA SOLIDA FLUO SIFAP x 6 unidades" aria-label="TEMPERA SOLIDA FLUO SIFAP x 6 unidades" class="js-product-item-image-link-private ">
+                                <a href="https://verdun.mitiendanube.com/productos/tempera-solida-fluo-sifap-x-6-unidades/?entry_path=category" title="TEMPERA SOLIDA FLUO SIFAP x 6 unidades" aria-label="TEMPERA SOLIDA FLUO SIFAP x 6 unidades" class="js-product-item-image-link-private ">
             
                 
                 
@@ -571,7 +566,7 @@ Leídos 7227 productos, 7094 con precio, 7172 con foto, 2838 sin stock.
                 data-nubesdk-slot-pick="68272442"                                                                            ></div>
             
 
-                    <a href="https://verdun.mitiendanube.com/productos/tempera-solida-fluo-sifap-x-6-unidades/" title="TEMPERA SOLIDA FLUO SIFAP x 6 unidades" class="js-item-name item-name" aria-label="TEMPERA SOLIDA FLUO SIFAP x 6 unidades" data-store="product-item-name-68272442">
+                    <a href="https://verdun.mitiendanube.com/productos/tempera-solida-fluo-sifap-x-6-unidades/?entry_path=category" title="TEMPERA SOLIDA FLUO SIFAP x 6 unidades" class="js-item-name item-name" aria-label="TEMPERA SOLIDA FLUO SIFAP x 6 unidades" data-store="product-item-name-68272442">
                                                     TEMPERA SOLIDA FLUO SIFAP x 6 unidades
                                             </a>
 
@@ -601,8 +596,8 @@ Leídos 7227 productos, 7094 con precio, 7172 con foto, 2838 sin stock.
                                         $0,00
                                     </span>
                                 </span>
-                                                        <span class="js-price-display item-price h6" data-product-price="1360000">
-                                                                    $13.600,00
+                                                        <span class="js-price-display item-price h6" data-product-price="1380000">
+                                                                    $13.800,00
                                                             </span>
                         </div>
                     
@@ -675,18 +670,18 @@ Leídos 7227 productos, 7094 con precio, 7172 con foto, 2838 sin stock.
         },
         "name": "TEMPERA SOLIDA FLUO SIFAP x 6 unidades",
         "image": "https://dcdn-us.mitiendanube.com/stores/001/396/399/products/__0004_fluo1-234f5a95c2e3286efd16051465128825-480-0.webp",
-        "description": "DESCUBRÍ UNA NUEVA FORMA DE PINTAR   * No tóxico   * Listo para usar   * No mancha (lavable)  *Rinde mucho más cada unidad, como un pote de 200ml  ",
+        "description": "Comprá online TEMPERA SOLIDA FLUO SIFAP x 6 unidades por $13.800,00.",
                 "sku": "139",
                                     "weight": {
                 "@type": "QuantitativeValue",
                 "unitCode": "KGM",
-                "value": "0.0100"
+                "value": "0.01"
             },
                         "offers": {
             "@type": "Offer",
             "url": "https://verdun.mitiendanube.com/productos/tempera-solida-fluo-sifap-x-6-unidades/",
             "priceCurrency": "ARS",
-            "price": "13600",
+            "price": "13800",
             "availability": "https://schema.org/InStock",
                         "inventoryLevel": {
                 "@type": "QuantitativeValue",
